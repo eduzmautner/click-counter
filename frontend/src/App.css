@@ -1,0 +1,78 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Geist Mono', monospace;
+  background: #f5f5f0;
+  color: #1a1a1a;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.container {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+}
+
+h1 {
+  font-size: 2rem;
+  font-weight: 600;
+  color: #1a1a1a;
+}
+
+.count {
+  font-size: 6rem;
+  font-weight: 700;
+  color: #7c6cf8;
+  line-height: 1;
+  min-width: 3ch;
+}
+
+.buttons {
+  display: flex;
+  gap: 1rem;
+}
+
+button {
+  padding: 0.75rem 2rem;
+  font-size: 1rem;
+  font-weight: 600;
+  font-family: 'Geist Mono', monospace;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #2d9e5f;
+  color: #fff;
+  transition: background 0.15s, transform 0.1s;
+}
+
+button:hover:not(:disabled) {
+  background: #228a4f;
+}
+
+button:active:not(:disabled) {
+  transform: scale(0.97);
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+button.reset {
+  background: #3a3a4a;
+  color: #aaa;
+}
+
+button.reset:hover:not(:disabled) {
+  background: #c0392b;
+  color: #fff;
+}

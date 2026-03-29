@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create:*)",
+      "Bash(npm install:*)",
+      "Bash(mkdir -p /Users/eduardomautner/claude_project_1/backend)",
+      "Bash(npm init:*)",
+      "Bash(curl -s -X POST http://localhost:3001/api/clicks)",
+      "Bash(curl -s http://localhost:3001/api/clicks)",
+      "Bash(curl -s -X POST http://localhost:3001/api/clicks/reset)",
+      "Bash(pkill -f \"node index.js\")",
+      "Bash(code .)",
+      "Bash(echo \"Exit code: $?\")",
+      "Bash(docker --version)",
+      "Bash(docker run:*)",
+      "Bash(docker rm:*)",
+      "Bash(docker exec:*)",
+      "Bash(npm uninstall:*)"
+    ]
+  }
+}
